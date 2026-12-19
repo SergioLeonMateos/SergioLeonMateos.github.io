@@ -4,80 +4,208 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi Blog Personal</title>
+  <title>Sergio León Mateos · Desarrollador de software</title>
+  <meta name="description" content="Sergio León Mateos, desarrollador de software en NTT DATA. Python, Java, Spring Boot, microservicios y AWS.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Sergio León Mateos · Desarrollador de software">
+  <meta property="og:description" content="Desarrollador de software en NTT DATA. Python, Java, Spring Boot, microservicios y AWS.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sergioleonmateos.github.io/">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
-  <header>
-    <h1>Hola, soy Sergio</h1>
-    <nav>
-      <a href="#inicio">Inicio</a>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#blog">Blog</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-    <button id="theme-toggle">🌓 Cambiar tema</button>
+  <a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#inicio">Sergio León Mateos</a>
+      <nav aria-label="Principal">
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#trayectoria" data-i18n="nav.path">Trayectoria</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#tecnologias" data-i18n="nav.tech">Tecnologías</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section id="inicio">
-      <h2>Bienvenido</h2>
-      <div class="img-presentacion-container">
-        <img src="images/FotoSergio.jpg" alt="Foto de Sergio" class="foto-perfil">
-        <div class="presentacion-textos">
-          <p>Hola, soy <strong>Sergio León Mateos</strong>, estudiante de 1º Desarrollo de Aplicaciones Web en el I.E.S
-            Augustóbriga (Navalmoral de la Mata), apasionado por la tecnología y la creación de soluciones útiles.</p>
-          <p>En mayo de 2025 realicé mis prácticas en la empresa <strong>NTT DATA Salamanca</strong> (100 horas). Al
-            finalizarlas, conseguí ganar un concurso de creación de una página web CRUD junto a mis otros
-            tres compañeros en un reto llamado <strong>RETO FINAL NTT DATA.</strong></p>
-          <p>También he completado un curso de <strong>fundamentos de Spring Boot (11 horas)</strong> para comenzar a
-            introducirme en el desarrollo backend con Java.</p>
-          <p>Mi objetivo es seguir aprendiendo Java, Springboot y desarrollo de apps multiplataforma. Aquí compartiré
-            mis proyectos y aprendizajes mientras avanzo en mi camino como desarrollador.</p>
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Desarrollador de software · NTT DATA</p>
+          <h1>Sergio León Mateos</h1>
+          <p class="lead" data-i18n="hero.lead">Desarrollo backend con Python y Java en proyectos del sector asegurador:
+            microservicios, procesos batch y nube.</p>
+          <div class="actions">
+            <a class="btn primary" href="#contacto" data-i18n="hero.cta">Contactar</a>
+            <a class="btn" href="https://www.linkedin.com/in/sergio-leon-mateos" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/SergioLeonMateos" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
+        <img class="portrait" src="images/FotoSergio.jpg" width="320" height="320" alt="Retrato de Sergio León Mateos"
+          data-i18n-alt="hero.alt" fetchpriority="high">
+      </div>
+    </section>
+
+    <section id="sobre-mi">
+      <div class="wrap narrow">
+        <h2 data-i18n="about.title">Sobre mí</h2>
+        <p data-i18n-html="about.p1">Soy desarrollador de software en <strong>NTT DATA</strong>, en un proyecto del sector asegurador.
+          Trabajo con Python y Java (Spring Boot) en una arquitectura de microservicios sobre AWS, con procesos batch
+          orquestados con Airflow y Jenkins y contenedores con Docker y Rancher.</p>
+        <p data-i18n-html="about.p2">Llegué al desarrollo después de ocho años como mozo de almacén. A los 31 años volví a estudiar,
+          cursé Desarrollo de Aplicaciones Multiplataforma y, durante las prácticas en NTT DATA Salamanca, gané con tres
+          compañeros el Reto Final con una aplicación web.</p>
+        <p data-i18n-html="about.p3">Me importa que el software sea mantenible: tipado, tests antes que código y decisiones
+          documentadas. Fuera del trabajo exploro el <strong>Spec-Driven Development</strong> con Claude.</p>
+      </div>
+    </section>
+
+    <section id="trayectoria" class="alt">
+      <div class="wrap narrow">
+        <h2 data-i18n="path.title">Trayectoria</h2>
+        <ol class="timeline">
+          <li>
+            <span class="when" data-i18n="path.now">Actualidad</span>
+            <h3 data-i18n="path.job.title">Desarrollador de software · NTT DATA</h3>
+            <p data-i18n="path.job.text">Proyecto para el sector asegurador: Python, Java y Spring Boot, microservicios en AWS
+              (S3, CloudWatch), Airflow, procesos batch con Jenkins y Docker con Rancher. Uso Kiro como asistente de
+              desarrollo en el proyecto.</p>
+          </li>
+          <li>
+            <span class="when" data-i18n="path.intern.when">Mayo de 2025</span>
+            <h3 data-i18n="path.intern.title">Prácticas · NTT DATA Salamanca</h3>
+            <p data-i18n="path.intern.text">100 horas de prácticas. Primer puesto en el Reto Final de NTT DATA, en un equipo de
+              cuatro, con una aplicación web CRUD.</p>
+          </li>
+          <li>
+            <span class="when" data-i18n="path.edu.when">Formación</span>
+            <h3 data-i18n="path.edu.title">Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</h3>
+            <p data-i18n="path.edu.text">Ciclo formativo de grado superior. Además, curso de fundamentos de Spring Boot (11 horas).</p>
+          </li>
+        </ol>
       </div>
     </section>
 
     <section id="proyectos">
-      <h2>Mis Proyectos</h2>
-      <div id="contenedor-proyectos"></div>
+      <div class="wrap">
+        <h2 data-i18n="projects.title">Proyectos</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Primitiva AI Lab</h3>
+            <p data-i18n="projects.p1">Análisis estadístico del histórico de La Primitiva y generador de apuestas con criterios
+              declarados. Probabilidad y estadística, sin predicción. Construido con Spec-Driven Development y Claude Code.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>pytest</li>
+              <li>mypy</li>
+              <li>SDD</li>
+            </ul>
+            <a class="more" href="https://github.com/SergioLeonMateos/primitiva-ai-lab" target="_blank" rel="noopener"
+              data-i18n="projects.view">Ver en GitHub</a>
+          </article>
+          <article class="card">
+            <h3>Proyecto CRUD · NTT DATA</h3>
+            <p data-i18n="projects.p2">Aplicación web CRUD con gestión de usuarios y tareas, desarrollada en equipo durante las
+              prácticas en NTT DATA. Ganadora del Reto Final.</p>
+            <ul class="tags">
+              <li>TypeScript</li>
+              <li>CRUD</li>
+              <li data-i18n="projects.team">Trabajo en equipo</li>
+            </ul>
+            <a class="more" href="https://github.com/SergioLeonMateos/ProyectoCRUD-NTT" target="_blank" rel="noopener"
+              data-i18n="projects.view">Ver en GitHub</a>
+          </article>
+          <article class="card">
+            <h3>CatalogoApp</h3>
+            <p data-i18n="projects.p3">Aplicación web para gestionar un catálogo de productos, con Spring Boot y Thymeleaf.</p>
+            <ul class="tags">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Thymeleaf</li>
+            </ul>
+            <a class="more" href="https://github.com/SergioLeonMateos/CatalogoApp" target="_blank" rel="noopener"
+              data-i18n="projects.view">Ver en GitHub</a>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="blog">
-      <h2>Blog</h2>
-      <div id="blog-entradas"></div>
-      <div id="blog-detalle" style="display:none;"></div>
+    <section id="tecnologias" class="alt">
+      <div class="wrap">
+        <h2 data-i18n="tech.title">Tecnologías</h2>
+        <div class="stack">
+          <div>
+            <h3 data-i18n="tech.lang">Lenguajes y frameworks</h3>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="tech.cloud">Nube y datos</h3>
+            <ul class="tags">
+              <li>AWS</li>
+              <li>S3</li>
+              <li>CloudWatch</li>
+              <li>Airflow</li>
+              <li data-i18n="tech.micro">Microservicios</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="tech.ops">Despliegue y automatización</h3>
+            <ul class="tags">
+              <li>Jenkins</li>
+              <li>Docker</li>
+              <li>Rancher</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="tech.quality">Calidad y asistentes de IA</h3>
+            <ul class="tags">
+              <li>pytest</li>
+              <li>mypy</li>
+              <li>Claude Code</li>
+              <li>Kiro</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section id="contacto">
-      <h2>Contacto</h2>
-      <p>Puedes escribirme a: <a href="mailto:sergio.leon.mateos@gmail.com">sergio.leon.mateos@gmail.com</a></p>
+      <div class="wrap narrow">
+        <h2 data-i18n="contact.title">Contacto</h2>
+        <p data-i18n="contact.text">Si quieres hablar de un proyecto o de una oportunidad, escríbeme.</p>
+        <ul class="contact">
+          <li><span data-i18n="contact.mail">Correo</span>
+            <a href="mailto:sergio.leon.mateos@gmail.com">sergio.leon.mateos@gmail.com</a></li>
+          <li>LinkedIn
+            <a href="https://www.linkedin.com/in/sergio-leon-mateos" target="_blank" rel="noopener">linkedin.com/in/sergio-leon-mateos</a></li>
+          <li>GitHub
+            <a href="https://github.com/SergioLeonMateos" target="_blank" rel="noopener">github.com/SergioLeonMateos</a></li>
+        </ul>
+      </div>
     </section>
-
-    <div class="redes-sociales">
-      <span><strong>Sígueme en mis redes sociales:</strong></span>
-      <a href="http://www.linkedin.com/in/sergio-leon-mateos" target="_blank" aria-label="LinkedIn">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" />
-      </a>
-      <a href="https://github.com/SergioLeonMateos" target="_blank" aria-label="GitHub">
-        <img class="github-logo-claro"
-          src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" />
-        <svg class="github-logo-oscuro" width="36" height="36" viewBox="0 0 24 24" fill="white"
-          xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;">
-          <path
-            d="M12 0.297C5.373 0.297 0 5.67 0 12.297c0 5.302 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.011-1.04-.017-2.04-3.338.726-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.775.418-1.305.762-1.605-2.665-.304-5.466-1.332-5.466-5.931 0-1.31.469-2.381 1.236-3.221-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.553 3.297-1.23 3.297-1.23.653 1.653.242 2.873.119 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.804 5.625-5.475 5.921.43.371.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .321.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
-        </svg>
-      </a>
-
-    </div>
-
   </main>
 
-  <footer>
-    <p>&copy; 2025 Sergio León Mateos</p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Sergio León Mateos</p>
+    </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 
 </html>
